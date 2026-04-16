@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yay Campus</title>
+    <meta
+      name="description"
+      content="Yay Campus helps first-year university students settle in, make friends, and feel ready for freshman life."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand-mark" href="#top">Yay Campus</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#why">Why it works</a>
+          <a href="#starter-pack">Starter pack</a>
+          <a href="#community">Community</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a class="header-cta" href="#starter-pack">Build your first week</a>
+      </header>
+
+      <main id="top">
+        <section class="hero-section">
+          <div class="hero-copy">
+            <p class="eyebrow">Freshman year, but less overwhelming</p>
+            <h1>Campus feels way better when you know where to start.</h1>
+            <p class="hero-text">
+              Yay Campus gives new university students a bright, practical
+              starting point for friends, routines, support, and all the small
+              things that make the first semester click.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-button" href="#starter-pack">See the starter pack</a>
+              <a class="secondary-button" href="#why">Explore the vibe</a>
+            </div>
+            <div class="hero-metrics">
+              <article class="metric-card">
+                <span>First-week wins</span>
+                <strong>12 easy moves</strong>
+              </article>
+              <article class="metric-card">
+                <span>Freshman-friendly</span>
+                <strong>No jargon, no stress</strong>
+              </article>
+              <article class="metric-card">
+                <span>Built for connection</span>
+                <strong>Clubs, rooms, routines</strong>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-card hero-card-main">
+              <p class="card-label">This week on campus</p>
+              <h2 id="tipTitle">Find one place that feels like yours.</h2>
+              <p id="tipDescription">
+                Start with a library floor, sunny study nook, or cafe corner you
+                can return to between classes.
+              </p>
+              <div class="hero-tags">
+                <span>Study spots</span>
+                <span>Good energy</span>
+                <span>Low pressure</span>
+              </div>
+            </div>
+
+            <div class="hero-stack">
+              <article class="hero-card accent-card coral">
+                <p class="card-label">Tiny mission</p>
+                <strong>Say hi to one person before your second class.</strong>
+              </article>
+              <article class="hero-card accent-card blue">
+                <p class="card-label">Quick confidence boost</p>
+                <strong>Most people are also hoping someone starts the conversation.</strong>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="feature-band" id="why">
+          <article class="feature-intro">
+            <p class="eyebrow">Inspired by playful product storytelling</p>
+            <h2>A vibrant guide for the messy, exciting start of uni life.</h2>
+            <p>
+              The layout leans big, rounded, and energetic so it feels more like
+              a campus companion than a brochure. Each section is designed to
+              answer the questions freshmen actually have.
+            </p>
+          </article>
+
+          <div class="feature-grid">
+            <article class="feature-card lemon">
+              <span class="feature-step">01</span>
+              <h3>Start soft</h3>
+              <p>
+                Ease into campus by choosing one routine, one space, and one
+                familiar face instead of trying to do everything at once.
+              </p>
+            </article>
+            <article class="feature-card mint">
+              <span class="feature-step">02</span>
+              <h3>Find your people</h3>
+              <p>
+                Clubs, residence events, and lab chats all count. Real community
+                usually starts with repeated small moments.
+              </p>
+            </article>
+            <article class="feature-card sky">
+              <span class="feature-step">03</span>
+              <h3>Ask early</h3>
+              <p>
+                Academic support, counselling, accessibility, and peer mentors
+                work best when you use them before things pile up.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="starter-section" id="starter-pack">
+          <div class="section-heading">
+            <p class="eyebrow">Yay Campus starter pack</p>
+            <h2>Your first-week checklist</h2>
+          </div>
+
+          <div class="starter-layout">
+            <div class="checklist-panel">
+              <div class="panel-heading">
+                <div>
+                  <p class="card-label">Progress tracker</p>
+                  <h3>Stack easy wins fast</h3>
+                </div>
+                <span class="progress-pill"><strong id="checklistCount">0</strong>/6 done</span>
+              </div>
+
+              <div class="progress-bar" aria-hidden="true">
+                <span id="checklistProgress"></span>
+              </div>
+
+              <div class="checklist" id="checklist">
+                <label class="check-item">
+                  <input type="checkbox" checked />
+                  <span>Walk your route to tomorrow's first class.</span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" />
+                  <span>Message a roommate, classmate, or residence group chat.</span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" checked />
+                  <span>Save the student support office and campus security number.</span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" />
+                  <span>Pick one club or event to try this week.</span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" />
+                  <span>Find your favorite snack, coffee, or lunch stop.</span>
+                </label>
+                <label class="check-item">
+                  <input type="checkbox" />
+                  <span>Put assignment due dates into your calendar.</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="resource-panel">
+              <article class="resource-card lavender">
+                <p class="card-label">First 24 hours</p>
+                <h3>Do the basics that make tomorrow easier.</h3>
+                <p>
+                  ID card, class route, charger, water bottle, and one familiar
+                  contact can remove a surprising amount of stress.
+                </p>
+              </article>
+
+              <article class="resource-card peach">
+                <p class="card-label">Friendship tip</p>
+                <h3>Consistency beats charisma.</h3>
+                <p>
+                  Sit in similar spots, revisit the same events, and say hello
+                  again. Repetition is how campus starts feeling smaller.
+                </p>
+              </article>
+
+              <article class="resource-card aqua">
+                <p class="card-label">Study energy</p>
+                <h3>Use the two-hour rule.</h3>
+                <p>
+                  After every lecture, spend even a short block reviewing notes
+                  before they blur together.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="community-section" id="community">
+          <div class="community-copy">
+            <p class="eyebrow">What students need most</p>
+            <h2>Belonging, rhythm, and a place to land.</h2>
+            <p>
+              Freshman year is usually less about becoming perfect and more
+              about building anchors. Yay Campus highlights the tiny decisions
+              that make a new environment feel welcoming.
+            </p>
+          </div>
+
+          <div class="community-panels">
+            <article class="community-card spotlight">
+              <p class="card-label">Campus pulse</p>
+              <h3>What to focus on this week</h3>
+              <ul class="pulse-list">
+                <li>Choose one event that sounds fun, not just impressive.</li>
+                <li>Ask one professor or TA one small question.</li>
+                <li>Protect one hour for rest after a long day.</li>
+              </ul>
+            </article>
+
+            <article class="community-card quote-card">
+              <p class="card-label">Student energy</p>
+              <blockquote>
+                "The first time I stopped trying to look like I had it all
+                figured out was the first time campus started feeling friendly."
+              </blockquote>
+              <p class="quote-credit">First-year student, orientation week</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="faq-section" id="faq">
+          <div class="section-heading">
+            <p class="eyebrow">Questions freshmen actually ask</p>
+            <h2>You do not need to have university life mastered in week one.</h2>
+          </div>
+
+          <div class="faq-grid">
+            <article class="faq-card">
+              <h3>What if everyone else already has friends?</h3>
+              <p>
+                They usually do not. A lot of people are waiting for someone
+                else to break the silence first.
+              </p>
+            </article>
+            <article class="faq-card">
+              <h3>What if I feel behind already?</h3>
+              <p>
+                Start with the next clear step. One email, one calendar update,
+                one review session is enough to regain momentum.
+              </p>
+            </article>
+            <article class="faq-card">
+              <h3>What matters more than looking confident?</h3>
+              <p>
+                Knowing where your help lives. Advisors, tutoring, health
+                services, and peers are part of the campus experience.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
