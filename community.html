@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yay Campus Community</title>
+    <meta
+      name="description"
+      content="Explore clubs, campus vibes, and connection tips for first-year students with Yay Campus Community."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="community">
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand-mark" href="./index.html">Yay Campus</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+          data-nav-toggle
+        >
+          Menu
+        </button>
+        <nav class="site-nav" id="primaryNav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a href="./starter-pack.html">Starter Pack</a>
+          <a class="is-active" href="./community.html">Community</a>
+          <a href="./support.html">Support</a>
+        </nav>
+        <a class="header-cta" href="./starter-pack.html">Start your week</a>
+      </header>
+
+      <main>
+        <section class="page-hero" data-reveal>
+          <div>
+            <p class="eyebrow">Community</p>
+            <h1>You probably do not need more confidence. You need more repeats.</h1>
+            <p class="hero-text">
+              Campus friendships often start with low-stakes repetition: same
+              club, same hallway, same cafe, same hello.
+            </p>
+          </div>
+        </section>
+
+        <section class="filter-section" data-reveal>
+          <div class="section-copy">
+            <p class="eyebrow">Find your vibe</p>
+            <h2>Filter the kind of campus energy you want more of.</h2>
+          </div>
+          <div class="planner-controls" data-community-filter>
+            <button class="chip-button is-selected" type="button" data-filter="all">All vibes</button>
+            <button class="chip-button" type="button" data-filter="social">Social</button>
+            <button class="chip-button" type="button" data-filter="creative">Creative</button>
+            <button class="chip-button" type="button" data-filter="chill">Chill</button>
+            <button class="chip-button" type="button" data-filter="career">Career</button>
+          </div>
+
+          <div class="community-grid">
+            <article class="community-option tilt-card" data-vibe="social" data-reveal>
+              <p class="card-label">Social</p>
+              <h3>Residence mixers</h3>
+              <p>Good for meeting lots of people fast without needing a long-term commitment first.</p>
+            </article>
+            <article class="community-option tilt-card" data-vibe="creative" data-reveal>
+              <p class="card-label">Creative</p>
+              <h3>Student media or design club</h3>
+              <p>Great if conversation comes easier when you are building something together.</p>
+            </article>
+            <article class="community-option tilt-card" data-vibe="chill" data-reveal>
+              <p class="card-label">Chill</p>
+              <h3>Study groups and quiet cafes</h3>
+              <p>Low-pressure spaces where familiarity grows naturally over time.</p>
+            </article>
+            <article class="community-option tilt-card" data-vibe="career" data-reveal>
+              <p class="card-label">Career</p>
+              <h3>Department society</h3>
+              <p>Easy way to meet upper-years, hear honest advice, and make your degree feel less abstract.</p>
+            </article>
+            <article class="community-option tilt-card" data-vibe="social creative" data-reveal>
+              <p class="card-label">Social + Creative</p>
+              <h3>Open mic or student arts night</h3>
+              <p>Shared attention makes it easier to connect without forced small talk.</p>
+            </article>
+            <article class="community-option tilt-card" data-vibe="chill career" data-reveal>
+              <p class="card-label">Chill + Career</p>
+              <h3>Peer mentoring lounges</h3>
+              <p>Good if you want support, structure, and a calmer path into conversation.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="community-section" data-reveal>
+          <div class="community-copy">
+            <p class="eyebrow">Student energy</p>
+            <h2>Connection usually starts smaller than people think.</h2>
+            <p>
+              Instead of asking “How do I become outgoing?” ask “Where can I
+              show up twice this week?” That question is much easier to act on.
+            </p>
+          </div>
+          <div class="community-panels">
+            <article class="community-card spotlight">
+              <p class="card-label">Try this</p>
+              <h3>Three ways to make campus feel smaller</h3>
+              <ul class="pulse-list">
+                <li>Return to one club meeting even if the first one feels awkward.</li>
+                <li>Ask someone what program they are in instead of asking where they are from.</li>
+                <li>Choose one recurring campus space you want to recognize people in.</li>
+              </ul>
+            </article>
+            <article class="community-card quote-card">
+              <p class="card-label">First-year reminder</p>
+              <blockquote>
+                "You are not late to friendship just because it did not happen in orientation week."
+              </blockquote>
+              <p class="quote-credit">Yay Campus note to self</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yay Campus Starter Pack</title>
+    <meta
+      name="description"
+      content="Build your first week at university with the Yay Campus starter pack, checklist, and routine planner."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body data-page="starter">
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand-mark" href="./index.html">Yay Campus</a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primaryNav"
+          data-nav-toggle
+        >
+          Menu
+        </button>
+        <nav class="site-nav" id="primaryNav" aria-label="Primary">
+          <a href="./index.html">Home</a>
+          <a class="is-active" href="./starter-pack.html">Starter Pack</a>
+          <a href="./community.html">Community</a>
+          <a href="./support.html">Support</a>
+        </nav>
+        <a class="header-cta" href="./support.html">Find support</a>
+      </header>
+
+      <main>
+        <section class="page-hero" data-reveal>
+          <div>
+            <p class="eyebrow">Starter pack</p>
+            <h1>Your first week can be organized, social, and calm-ish.</h1>
+            <p class="hero-text">
+              Use this page to stack small wins, choose a routine that matches
+              your energy, and stop guessing what matters most first.
+            </p>
+          </div>
+        </section>
+
+        <section class="starter-layout" data-reveal>
+          <div class="checklist-panel">
+            <div class="panel-heading">
+              <div>
+                <p class="card-label">Progress tracker</p>
+                <h3>First-week checklist</h3>
+              </div>
+              <span class="progress-pill"><strong id="checklistCount">0</strong>/6 done</span>
+            </div>
+
+            <div class="progress-bar" aria-hidden="true">
+              <span id="checklistProgress"></span>
+            </div>
+
+            <div class="checklist" id="checklist" data-storage-key="yay-campus-checklist">
+              <label class="check-item">
+                <input type="checkbox" />
+                <span>Walk to all of tomorrow's classes before the day starts.</span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" />
+                <span>Add class times, assignment dates, and office hours to your calendar.</span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" />
+                <span>Introduce yourself to one classmate, roommate, or floormate.</span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" />
+                <span>Pick one student club, intramural, or event to try this week.</span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" />
+                <span>Save support contacts like advising, tutoring, and campus security.</span>
+              </label>
+              <label class="check-item">
+                <input type="checkbox" />
+                <span>Choose one regular study block you can repeat each week.</span>
+              </label>
+            </div>
+          </div>
+
+          <div class="resource-panel">
+            <article class="resource-card lavender tilt-card" data-reveal>
+              <p class="card-label">First 24 hours</p>
+              <h3>Do the basics that make tomorrow easier.</h3>
+              <p>ID card, charger, route check, and one familiar contact are a strong start.</p>
+            </article>
+            <article class="resource-card peach tilt-card" data-reveal>
+              <p class="card-label">Friendship tip</p>
+              <h3>Consistency beats charisma.</h3>
+              <p>Sit in similar areas and say hi again. Repetition is how campus starts shrinking.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="planner-section" data-reveal>
+          <div class="section-copy">
+            <p class="eyebrow">Routine builder</p>
+            <h2>Choose the kind of day you need.</h2>
+            <p>
+              Tap a vibe and Yay Campus will swap in a mini routine that fits
+              your energy instead of pretending every student works the same way.
+            </p>
+          </div>
+
+          <div class="planner-layout">
+            <div class="planner-controls" data-routine-picker>
+              <button class="chip-button is-selected" type="button" data-routine="steady">Steady</button>
+              <button class="chip-button" type="button" data-routine="social">Social</button>
+              <button class="chip-button" type="button" data-routine="reset">Reset</button>
+            </div>
+            <article class="planner-preview">
+              <p class="card-label">Today's rhythm</p>
+              <h3 id="routineTitle">Steady day</h3>
+              <p id="routineDescription">
+                Keep it balanced with a clear class plan, one meal break, and a
+                short review session before dinner.
+              </p>
+              <ul class="pulse-list" id="routineSteps">
+                <li>Preview one lecture before class.</li>
+                <li>Pick one quiet place to return to.</li>
+                <li>Review notes for 30 minutes before the evening ends.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
